@@ -71,7 +71,7 @@
 
 <hr/>
 
-<h2 align="left">Languages</h2>
+<h3 align="left">Languages</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp&theme=dark" height="75"/>
@@ -79,7 +79,7 @@
 
 <br/>
 
-<h2 align="left">Web & Backend</h2>
+<h3 align="left">Web & Backend</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,nodejs&theme=dark" height="75"/>
@@ -87,7 +87,7 @@
 
 <br/>
 
-<h2 align="left">Tools</h2>
+<h3 align="left">Tools</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="75"/>
