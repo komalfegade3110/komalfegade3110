@@ -7,7 +7,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF91D5&center=true&vCenter=true&width=600&lines=Heyy+I'm+Komal+Fegade+🌻;Frontend+%2B+Backend+Developer;AI+%26+Data+Science+Student;Welcome+to+my+GitHub!+💗" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF91D5&center=true&vCenter=true&width=600&lines=Heyy+I'm+Komal+Fegade+🌻;AI+%26+Data+Science+Student;Welcome+to+my+GitHub!+💗" />
 
 <br/>
 
@@ -34,8 +34,6 @@
 # 🌸 About Me
 
 ✨ Heyy! I'm **Komal Fegade** 🌻
-
-💻 Frontend + Backend Developer
 
 🎓 B.Tech in Artificial Intelligence & Data Science
 
