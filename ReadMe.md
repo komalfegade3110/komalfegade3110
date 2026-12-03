@@ -49,7 +49,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=2&section=header" width="100%"/>
 
-## 🎀 MY DEVELOPER WORLD
+##  MY DEVELOPER WORLD
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1000&color=FF91D5&center=true&vCenter=true&width=500&lines=Code+with+passion+%F0%9F%92%97;Create+with+creativity+%E2%9C%A8;Innovate+with+AI+%F0%9F%A4%96;Never+stop+learning+%F0%9F%8C%B8" />
 
@@ -59,7 +59,7 @@
 
 ## 💻 TECH STACK
 
-### 🌷 Programming Languages
+### Programming Languages
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=cpp,java,python,js,html,css&theme=dark"/>
@@ -116,13 +116,7 @@
 
 ---
 
-## 🐍 MY CONTRIBUTION SNAKE
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/komalfegade3110/komalfegade3110/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
-
-**Watch my contributions come alive! 💗**
 
 </div>
 
@@ -138,19 +132,13 @@
 
 ---
 
-## 🏆 GITHUB ACHIEVEMENTS
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=komalfegade3110&theme=dracula&no-frame=true&no-bg=true&margin-w=8&column=4"/>
-
-</div>
 
 ---
 
 <div align="center">
 
-## 💌 A LITTLE MESSAGE FOR YOU
+##  A LITTLE MESSAGE FOR YOU
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&pause=1200&color=FF91D5&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!+%F0%9F%92%97;Keep+dreaming%2C+keep+coding!+%F0%9F%8C%B8;See+you+in+my+next+project!+%E2%9C%A8" />
 
