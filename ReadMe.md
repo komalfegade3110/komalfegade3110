@@ -81,7 +81,7 @@
 
 <img src="https://img.shields.io/badge/Matplotlib-Data%20Visualization-orange?style=for-the-badge"/>
 
-</div>
+</div> 
 
 ---
 
