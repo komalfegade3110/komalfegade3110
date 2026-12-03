@@ -63,28 +63,41 @@
 
 ---
 
-# 💻 Tech Stack
 
-<div align="center">
 
-### 👩🏻‍💻 Programming Languages
+<hr/>
 
-<img src="https://skillicons.dev/icons?i=cpp,java,python,js,html,css"/>
+<h1 align="left">💻 Tech Stack</h1>
 
-### ⚙️ Tools & Technologies
+<hr/>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql"/>
+<h2 align="left">Languages</h2>
 
-### 🤖 AI & Data Science
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp&theme=dark" height="75"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=python"/>
+<br/>
 
-<img src="https://img.shields.io/badge/Matplotlib-Data%20Visualization-orange?style=for-the-badge"/>
+<h2 align="left">Web & Backend</h2>
 
-</div> 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs&theme=dark" height="75"/>
+</p>
+
+<br/>
+
+<h2 align="left">Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="75"/>
+</p>
+
+<br/>
+<hr/>
+ 
 
 ---
-
 # 🚀 Featured Projects
 
 ### 🗳️ VoteSnap Web Application
