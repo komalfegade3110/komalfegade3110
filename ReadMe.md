@@ -1,8 +1,7 @@
 #  
 <p align="left">
   
-    <img src="https://img.icons8.com/ios-filled/20/0A66C2/linkedin.png"/> in/komal-fegade-72739737b
-  </a>
+    
 </p>
 <!-- 🌸 Typing Animation -->
 <p align="center">
