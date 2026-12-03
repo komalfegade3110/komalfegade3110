@@ -25,7 +25,7 @@
 
 ### ✨ Dreaming in code, creating with passion!
 
-*She believed she could, so she coded.* 💗
+*She believed she could, so she coded.* 
 
 </div>
 
@@ -93,25 +93,6 @@ A prototype voting web application built to demonstrate modern UI and user inter
 
 🔗 [Live Demo](https://v0-votesnap-web-application.vercel.app/)
 
-### 💼 TalentProof
-
-AI-powered recruitment platform connecting recruiters and candidates through skill assessments and intelligent talent matching.
-
-### 🏥 MedConnect
-
-An AI-powered healthcare idea focused on helping users locate nearby medical stock and healthcare resources.
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=komalfegade3110&show_icons=true&theme=radical&hide_border=true&title_color=ff91d5&icon_color=ff69b4"/>
-
-<img width="95%" src="https://nirzak-streak-stats.vercel.app/?user=komalfegade3110&theme=radical&hide_border=true"/>
-
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=komalfegade3110&layout=compact&theme=radical&hide_border=true"/>
 
 </div>
 
@@ -131,7 +112,7 @@ An AI-powered healthcare idea focused on helping users locate nearby medical sto
 
 <img src="https://media.giphy.com/media/hvRJCLFzcasR4ia7z/giphy.gif" width="45"/>
 
-### Thanks for visiting my profile! 💗
+### Thanks for visiting my profile! 😊
 
 **Keep Coding. Keep Growing. Keep Shining.** ✨
 
