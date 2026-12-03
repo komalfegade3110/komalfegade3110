@@ -80,4 +80,4 @@ A prototype voting web application built to demonstrate modern UI and user inter
 
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40px">
   <b>Thanks for visiting my profile!</b>
-</p>
+</p> 
